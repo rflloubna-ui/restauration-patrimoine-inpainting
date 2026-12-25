@@ -1,0 +1,8 @@
+# torch, torchvision, numpy, pandas, matplotlib, pillow sont déjà installés sur Colab
+opencv-python-headless
+scikit-image
+lpips
+gradio>=4.44
+pyyaml
+tqdm
+kagglehub

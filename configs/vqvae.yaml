@@ -1,0 +1,10 @@
+# VQ-VAE : 128x128 -> grille 32x32 de codes
+hidden: 128
+num_codes: 512
+code_dim: 64
+n_res: 2
+commitment: 0.25
+decay: 0.99
+batch_size: 32
+epochs: 80
+lr: 0.0003

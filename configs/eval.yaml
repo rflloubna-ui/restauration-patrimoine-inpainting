@@ -1,0 +1,3 @@
+n_samples: 4       # nb de propositions par image
+n_eval: 50         # nb d'images de test par condition (augmenter si le temps le permet)
+mask_seed: 2024

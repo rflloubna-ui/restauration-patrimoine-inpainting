@@ -1,0 +1,13 @@
+# Données
+kaggle_dataset: anassiguedmi/moroccan-zellige
+source_url: https://www.kaggle.com/datasets/anassiguedmi/moroccan-zellige
+author: anassiguedmi (Kaggle)
+licence: "A_VERIFIER sur la page Kaggle (onglet Data > License)"
+size: 128            # 128x128 pour commencer ; 256 seulement si le temps le permet
+max_images: 1500
+split: [0.70, 0.15, 0.15]
+seed: 42
+# Masques
+mask_kinds: [square, central, irregular]
+mask_ratios: [0.10, 0.20, 0.40]
+train_ratio_range: [0.10, 0.40]

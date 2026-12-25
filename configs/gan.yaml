@@ -1,0 +1,10 @@
+# GAN d'inpainting (U-Net + PatchGAN)
+base: 64
+noise_ch: 1
+batch_size: 32
+epochs: 60
+lr_g: 0.0002
+lr_d: 0.0002
+lambda_adv: 1.0      # poids de la perte adversariale
+lambda_hole: 100.0   # poids de la L1 dans la zone manquante
+lambda_valid: 10.0   # poids de la L1 dans la zone connue
